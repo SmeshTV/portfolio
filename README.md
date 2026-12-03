@@ -1,100 +1,80 @@
 # 📚 Каталог проектов — Arman Smesh
 
-> Единая витрина всех моих работающих проектов. Здесь можно найти, изучить и, где возможно, использовать любой из них.
+> Витрина актуальных проектов. Мёртвые и тестовые репозитории отсюда убраны.
 
 [![GitHub](https://img.shields.io/badge/GitHub-SmeshTV-181717?logo=github)](https://github.com/SmeshTV)
-[![Profile](https://img.shields.io/badge/Profile-Arman%20Smesh-blue)](https://github.com/SmeshTV/SmeshTV)
 
 ---
 
 ## 👋 Обо мне
 
-Привет! Я **Арман Смеш** — full-stack разработчик из Алматы, студент KBTU. Строю веб-продукты, Discord-интеграции, инструменты для сообществ и эксперименты в data science.
+Привет! Я **Арман Нурмаханбетов (Smesh)** — Arman Nurmkhanbetov Maratuly, студент KBTU, 3-й курс. Пишу full-stack приложения: PWA с офлайн-работой и синхронизацией при появлении сети, образовательные платформы, интеграции с Reddit и Discord-экосистемами.
 
 - 🎓 Казахстанско-Британский технический университет (KBTU)
-- 📍 Алматы, Казахстан
-- 🔭 Интересы: web-разработка, Discord-боты, прикладной AI, data science
-- 🌱 Сейчас изучаю: Blender, Roblox Studio, IELTS
+- 🔭 Основные проекты сейчас: планировщик-PWA, платформа подготовки к тестам, учебные серии KBTU
+- 🏆 Отбор на конкурс от Mastercard по базам данных на 2 курсе — раньше, чем рассчитан курс; проект подан на ORTAQ 2026
 
 **На этом GitHub вы найдёте:**
-- 🚀 Готовые веб-приложения (PWA, SPA, лендинги)
-- 🤖 Discord-боты и community-платформы
-- 📊 Data science проекты и ML-пайплайны
-- 🛠️ Утилиты и автоматизации
-- 📚 Учебные проекты по курсам университета
+- 🚀 Веб-приложения (PWA, SPA)
+- 📚 Учебные проекты по курсам KBTU
+- 📊 Data science проект
+- 🤖 Проекты для Reddit
 
 ---
 
 ## 🧭 Как пользоваться каталогом
 
-Каждый проект — это отдельная страница с подробным описанием, стеком, инструкцией по запуску и пользой. Нажми на **«Подробнее»**, чтобы открыть страницу проекта, или на **«Репозиторий»**, чтобы перейти к коду.
-
-Значки:
-- ✅ Публичный репозиторий — можно клонировать и использовать
-- 🔒 Приватный репозиторий — описание и гайды доступны, код по запросу
-- 🧪 Прототип / учебный проект
+Значки статуса:
+- 🚧 **В работе** — проект живой, развивается
+- ✅ **Готово** — завершён, больше не развивается
+- 💤 **Заброшено — возможно вернусь**
+- 🔒 **Приватный репозиторий** — код по запросу
+- ✅ **Публичный репозиторий** — можно смотреть и форкать
 
 ---
 
-## 🚀 Продукты и платформы
+## 🚀 Продукты
 
 | Проект | Кратко | Стек | Статус | Ссылки |
 |---|---|---|---|---|
-| **LOLA Community Platform** | Discord-сообщество: XP/грибы, казино, магазин с ролями, игры, тикеты, админка | React, TS, Supabase, discord.js | 🔒 Приватный | [Подробнее](projects/lola-community-platform.md) · [Репо](https://github.com/SmeshTV/lola-community-platform) |
-| **Study Planner** | Offline-first PWA: расписание, задачи, привычки, дни рождения, заметки, напоминания | JS, Vite, Supabase, Firebase | 🔒 Приватный | [Подробнее](projects/planner.md) · [Репо](https://github.com/SmeshTV/planner) |
-| **KBTU Student Support** | Платформа подготовки к тестам: банк вопросов (12 типов), админ-CMS, i18n | React, TS, Supabase, Firebase | 🔒 Приватный | [Подробнее](projects/kbtu-student-support.md) · [Репо](https://github.com/SmeshTV/kbtu-student-support) |
-| **KBTU Underground Events** | Платформа событий университета: поиск, фильтры, отзывы, JWT | Angular, Django, DRF | 🔒 Приватный | [Подробнее](projects/kbtu-underground-events.md) · [Репо](https://github.com/SmeshTV/kbtu-underground-events) |
-| **KBTU Underground Chat** | Real-time чат для студентов KBTU | Node.js, WebSocket | 🔒 Приватный | [Подробнее](projects/kbtu-underground.md) · [Репо](https://github.com/SmeshTV/kbtu-underground) |
+| **Study Planner** | Учебный планировщик-PWA: расписание, задачи, привычки, дни рождения, офлайн-синк | JS, Vite 7, Supabase, Firebase, Netlify | 🚧 В работе · 🔒 Приватный | [Подробнее](projects/planner.md) · [Репо](https://github.com/SmeshTV/planner) |
+| **KBTU Student Support** | Образовательная платформа: тесты с объяснениями для школьников и студентов + админ-CMS | React 19, TS, Supabase, TipTap 3 | 🚧 В работе · 🔒 Приватный | [Подробнее](projects/kbtu-student-support.md) · [Репо](https://github.com/SmeshTV/kbtu-student-support) |
 
-## 🎮 Игры
+## 🤖 Reddit
 
 | Проект | Кратко | Стек | Статус | Ссылки |
 |---|---|---|---|---|
-| **БУНКЕР Онлайн** | Постапокалиптическая настольная игра на выживание, мультиплеер | React, TS, Node.js, Socket.io | 🔒 Приватный | [Подробнее](projects/bunker-online.md) · [Репо](https://github.com/SmeshTV/bunker-online) |
+| **Scam or Legit** | Ежедневная игра в Reddit: распознать мошеннический сайт | Devvit 0.15, React, TS | 🚧 В работе · ✅ Публичный | [Подробнее](projects/scam-or-legit.md) · [Репо](https://github.com/SmeshTV/scam-or-legit) |
 
-## 🛠️ Утилиты и боты
+## 📚 Учебные проекты KBTU
 
 | Проект | Кратко | Стек | Статус | Ссылки |
 |---|---|---|---|---|
-| **Minecraft Aternos Keepalive** | Бот, который держит бесплатный Aternos-сервер онлайн | Node.js, Mineflayer, Express | 🔒 Приватный | [Подробнее](projects/minecraft-aternos-keepalive.md) · [Репо](https://github.com/SmeshTV/minecraft-aternos-keepalive) |
-| **GPULease (vault-dev)** | Marketplace простаивающих GPU на Solana с escrow-контрактом | Solana, Rust/Anchor | ✅ Публичный | [Подробнее](projects/vault-dev.md) · [Репо](https://github.com/SmeshTV/vault-dev) |
+| **BIS Family Budget** | Трекер семейного бюджета (задание курса, развиваю для сессии) | React 19, TS, Supabase, Netlify | 🚧 В работе · ✅ Публичный | [Подробнее](projects/bis-family-budget.md) · [Репо](https://github.com/SmeshTV/bis-family-budget) |
+| **Smart Campus (серия)** | Одно приложение доступности аудиторий: классическая разработка, рефакторинг через AI, сравнение кода и лоу-кода, командный workflow | React, Vite, TS | 🚧 В работе · ✅ Публичные | [Подробнее](projects/smart-campus-series.md) |
+| **Coursework** | Репозитории по курсам: Principles of Programming, веб-разработка, ООП | Python, Java | 🚧 В работе · 🔒 Приватные | [Подробнее](projects/coursework.md) |
 
 ## 📊 Data Science
 
 | Проект | Кратко | Стек | Статус | Ссылки |
 |---|---|---|---|---|
-| **MQD Hidden Entrepreneurs** | Классификатор бизнес/потребительских карт + поиск «скрытых предпринимателей» | Python, pandas, CatBoost, SHAP | 🔒 Приватный | [Подробнее](projects/mqd-hidden-entrepreneurs.md) · [Репо](https://github.com/SmeshTV/mqd-hidden-entrepreneurs) |
+| **MQD Hidden Entrepreneurs** | Модель, выявляющая «скрытых предпринимателей» по транзакциям; конкурс от Mastercard по базам данных | Python, pandas, CatBoost, SHAP | ✅ Готово, больше не развиваю · 🔒 Приватный | [Подробнее](projects/mqd-hidden-entrepreneurs.md) · [Репо](https://github.com/SmeshTV/mqd-hidden-entrepreneurs) |
 
-## 🎨 Лендинги и прототипы
+## 💤 Открыто для продолжения
 
-| Проект | Кратко | Стек | Статус | Ссылки |
-|---|---|---|---|---|
-| **RV Rental Landing** | Адаптивный лендинг аренды автодомов с формой и слайдером | HTML, CSS, JS | ✅ Публичный + [Demo](https://smeshtv.github.io/rv-rental-landing/) | [Подробнее](projects/rv-rental-landing.md) · [Репо](https://github.com/SmeshTV/rv-rental-landing) |
-| **Wally LifeOS PWA** | Offline-first дашборд продуктивности (задачи, привычки, Pomodoro) | HTML, CSS, JS, PWA | 🔒 Приватный | [Подробнее](projects/wally-lifeos-pwa-prototype.md) · [Репо](https://github.com/SmeshTV/wally-lifeos-pwa-prototype) |
-
-## 📚 Учебные проекты
-
-Небольшие проекты по курсам KBTU (Python, Java, веб-разработка). Сгруппированы на одной странице.
-
-- [Учебные проекты](projects/coursework.md) — Web-Dev, PP2, OOP, Website-project, work, -Rufier-test
+| Проект | Кратко | Статус | Ссылки |
+|---|---|---|---|
+| **KBTU Underground** | Real-time чат для студентов KBTU | 💤 Заброшено — возможно вернусь; репозиторий публичный, открыт к форкам | [Подробнее](projects/kbtu-underground.md) · [Репо](https://github.com/SmeshTV/kbtu-underground) |
 
 ---
-
-## 🛠️ Общий стек
-
-- **Frontend:** React, Angular, TypeScript, Tailwind CSS, Vite, HTML/CSS/JS
-- **Backend:** Node.js, Django, DRF, Supabase, Express, Socket.io
-- **Data:** PostgreSQL, SQLite, Python, pandas, CatBoost, SHAP
-- **Интеграции:** Discord.js, Telegram Bot API, PWA, Solana/Anchor, Firebase
 
 ## 📬 Контакты
 
 - GitHub: [@SmeshTV](https://github.com/SmeshTV)
-- Telegram: [@arman_helper_bot](https://t.me/arman_helper_bot)
+- LinkedIn: [Arman Nurmakhanbetov](https://www.linkedin.com/in/arman-nurmakhanbetov/)
+- Telegram: [@noo_ladno](https://t.me/noo_ladno)
 - Email: smeshtrend@gmail.com
 
 ---
 
 > Хочешь доступ к приватному проекту или сотрудничество — пиши на email или в Telegram.
-
-_Каталог обновляется по мере выхода новых проектов._
